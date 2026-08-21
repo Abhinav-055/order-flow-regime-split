@@ -1,0 +1,7 @@
+huggingface_hub>=0.20
+pandas>=2.0
+numpy>=1.24
+polars>=1.0
+pyarrow>=14.0
+matplotlib>=3.8
+jupyter>=1.0
